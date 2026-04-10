@@ -98,7 +98,11 @@ When voiced dialogue is in scope, the Sound Designer manages the full voice prod
 
 ### 6. Asset Delivery & Pipeline
 
-- Delivering all audio files at the correct format (WAV, OGG, or as specified), sample rate, bit depth, and loudness normalization standard
+During Pre-Production, the Sound Designer consults with the Lead Programmer on the TDD sections covering audio system architecture, middleware choice, adaptive music structure, and delivery specs. The Sound Designer's input at this stage is essential — these decisions directly constrain all audio work that follows.
+
+Once the TDD is established:
+
+- Delivering all audio files at the correct format, sample rate, bit depth, and loudness normalization standard as defined in the TDD
 - Following naming conventions and folder structures established at the start of production
 - Providing clear documentation alongside deliveries: what each file is, where it belongs, and any notes relevant to integration
 - Communicating proactively when a deliverable is blocked, behind schedule, or needs a scope adjustment

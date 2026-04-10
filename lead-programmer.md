@@ -30,6 +30,7 @@ The Lead Programmer works in close alignment with the Game Director, who sets th
 The Lead Programmer owns the structural decisions that everything else is built on:
 
 - Designing and maintaining the overall code architecture and system structure
+- Writing and maintaining the Technical Design Document (TDD) during Pre-Production — defining engine setup, system architecture, asset specifications, and performance budgets across all disciplines
 - Making engine-level decisions: Unity (primary), with Unreal Engine or Godot introduced if project needs require it
 - Evaluating and integrating third-party tools, plugins, and middleware
 - Ensuring systems are built to scale as the team and project grow
@@ -45,6 +46,7 @@ The Lead Programmer owns the structural decisions that everything else is built 
 The Lead Programmer is responsible for building and maintaining the systems every other team member depends on:
 
 - Gameplay systems: player mechanics, input, physics interactions, AI, game state management
+- Animation systems: Animator Controllers, blend trees, transition logic, and cutscene sequencing
 - UI and menu systems, in collaboration with 2D artists and the Game Director
 - Save/load systems, settings, and persistent data
 - Audio integration and event-driven sound systems
@@ -55,15 +57,16 @@ The Lead Programmer is responsible for building and maintaining the systems ever
 
 ### 3. Asset Integration & Pipeline
 
-The Lead Programmer is responsible for integrating assets from artists and designers into the engine and ensuring the pipeline runs smoothly:
+The Lead Programmer is responsible for integrating assets from artists into the engine. Artists deliver files — they do not work inside the engine directly.
 
 - Importing and configuring 3D and 2D assets to meet technical specifications
 - Setting up materials, shaders, and rendering configurations
+- Collaborating with the 3D Artist (and the 2D Artist for 2D-specific cases) on custom shader development — the artist describes the intended visual result, the Lead Programmer implements it
 - Flagging asset issues early to avoid rework — communication with artists happens before integration, not after
 - Maintaining the asset pipeline so that handoffs between artists and engine are predictable and well-documented
 
 > **Boundary — Artists**
-> Artists are responsible for delivering assets that meet the agreed-upon technical specifications. The Lead Programmer is responsible for defining those specs clearly and flagging deviations promptly. When specs change on either side, it's communicated before work begins, not discovered at handoff.
+> Artists are responsible for delivering assets that meet the agreed-upon technical specifications defined in the TDD. The Lead Programmer is responsible for defining those specs clearly and flagging deviations promptly. Artists do not work inside the engine — all in-engine setup, configuration, and integration is the Lead Programmer's responsibility.
 
 ---
 
@@ -71,6 +74,7 @@ The Lead Programmer is responsible for integrating assets from artists and desig
 
 The Lead Programmer sets the technical bar for the project and is responsible for maintaining it:
 
+- Writing and maintaining the TDD in consultation with artists (on asset specs and performance budgets) and the Sound Designer (on audio system architecture and delivery specs)
 - Establishing and enforcing coding standards, naming conventions, and project structure
 - Writing and maintaining technical documentation so systems are understandable to future team members
 - Reviewing code if and when additional programmers join the team
@@ -130,6 +134,17 @@ Report bugs and blockers as soon as you encounter them. Don't wait to see if the
 - Communicate changes to your work that might affect integration before they happen
 - Use the tools and pipelines as documented — workarounds create problems downstream
 - Surface technical concerns early rather than waiting until a deadline
+
+---
+
+## What This Role Is Not
+
+- Creative direction over gameplay, art, or audio — those decisions are owned by the Game Director, artists, and Sound Designer respectively
+- Production management or sprint planning — owned by the Game Director
+- Community management or marketing — owned by the Community Manager
+- Art asset creation of any kind — 3D modeling, rigging, animation, texturing, and 2D illustration are owned by the artists
+- Audio asset creation — owned by the Sound Designer
+- Final approval on creative direction — the Lead Programmer's technical recommendations inform creative decisions but do not override them
 
 ---
 

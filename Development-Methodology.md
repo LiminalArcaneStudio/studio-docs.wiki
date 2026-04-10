@@ -2,102 +2,183 @@
 
 **Liminal Arcane — Studio Documentation**
 
-> ⚠️ *This page needs to be completed. The structure below is a starting point — fill in the details that reflect how the team actually works.*
+---
+
+## Overview
+
+Liminal Arcane's development process is adapted from the Software Development Life Cycle (SDLC). The classic SDLC phases have been restructured to fit the realities of indie game development — leaner documentation, creative-first thinking, and small team dynamics. The goal is enough structure to keep work organized and decisions traceable, without overhead that slows things down.
+
+Every project at Liminal Arcane moves through seven phases. Some phases are short; some are long. All of them are intentional.
 
 ---
 
-## Philosophy
+## The Seven Phases
 
-*A brief statement on how Liminal Arcane approaches development — what we prioritize, what we avoid, and the general spirit of how the team works.*
+### Phase 1 — Concept
 
-**Placeholder:** We build iteratively, communicate openly, and...
+**Goal:** Determine whether an idea is worth pursuing.
+
+A project begins with a [Project Proposal](Project-Proposal-Template). Any team member can submit one. Outside collaborators may also submit a proposal, but this is rare and requires discussion with the full team before submission is accepted for review.
+
+The Game Director reviews all proposals. Approved proposals move to Pre-Production. Rejected proposals receive written feedback.
+
+**Key output:** Approved Project Proposal
+
+**Who owns it:** Project Owner (submits), Game Director (approves)
+
+---
+
+### Phase 2 — Pre-Production
+
+**Goal:** Define the game fully enough that the team can build it confidently.
+
+Pre-Production is the most important phase and the one most studios rush. It ends when the Game Design Document is complete and signed off — not before. No full production work begins until the GDD exists.
+
+Pre-Production includes:
+- Writing the Game Design Document (GDD) — owned by the Project Owner and Game Director collaboratively
+- Writing the Technical Design Document (TDD) — owned by the Lead Programmer, approved by the Game Director, with artists and Sound Designer consulted on the sections that constrain their work
+- Assembling the team and assigning roles
+- Establishing the art style (Art Style Guide)
+- Establishing the audio direction (Audio Style Guide)
+- Prototyping core mechanics to validate assumptions before committing to full production
+- Setting up pipelines: version control, folder structure, naming conventions, build workflow
+- Defining the first production milestone
+
+**Key outputs:** GDD, TDD, Art Style Guide, Audio Style Guide, working prototype (if applicable)
+
+**Who owns it:** Game Director (production setup, pipelines, GDD approval), Project Owner (narrative and character direction within GDD), Lead Programmer (TDD)
+
+---
+
+### Phase 3 — Production
+
+**Goal:** Build the game.
+
+Production is structured in sprints. Each sprint has a defined set of tasks, a clear owner for each task, and a target completion date. The Game Director manages the sprint backlog and runs check-ins.
+
+Production principles:
+- Work in short cycles — ship something testable at the end of every sprint
+- Scope is managed actively — if something is taking longer than planned, it gets flagged and resolved, not quietly carried over
+- The GDD is the source of truth — changes to design go through the Game Director and are reflected in the GDD before they are built
+
+**Key outputs:** Regular stable builds, updated Milestone & Roadmap
+
+**Who owns it:** Game Director (production management), Lead Programmer (technical execution)
+
+---
+
+### Phase 4 — Alpha
+
+**Goal:** Achieve feature completeness.
+
+Alpha is reached when all core systems and content are implemented, even if rough. The game is playable from start to finish. Alpha is not about polish — it is about confirming that everything that needs to exist, exists.
+
+Alpha criteria:
+- All gameplay systems implemented
+- All levels and areas present in some form
+- Core audio and visual assets in place (may be placeholder quality)
+- No progression-blocking bugs
+
+**Key output:** Alpha build
+
+**Who owns it:** Lead Programmer (build stability), Game Director (scope sign-off)
+
+---
+
+### Phase 5 — Beta
+
+**Goal:** Achieve content completeness and prepare for release.
+
+Beta begins when Alpha is signed off. The focus shifts from building to polishing, fixing, and balancing. No new features are added in Beta — if something new is proposed, it goes in the backlog for a post-release update.
+
+Beta includes:
+- Bug fixing and stability work
+- Performance optimization
+- Audio and visual polish
+- Balance passes
+- Playtesting — internal and, where possible, external
+- Platform certification preparation if applicable
+
+**Key output:** Beta build, bug tracker, test results
+
+**Who owns it:** Lead Programmer (technical stability), Game Director (quality sign-off)
+
+---
+
+### Phase 6 — Release
+
+**Goal:** Ship the game.
+
+Release is not a single moment — it is a phase with its own checklist. Store pages, press materials, community announcements, and build certification all happen here. The Community Manager owns the external-facing side; the Lead Programmer owns the build.
+
+**Key output:** Shipped game, press kit, store page
+
+**Who owns it:** Community Manager (external), Lead Programmer (build), Game Director (final approval)
+
+---
+
+### Phase 7 — Post-Release
+
+**Goal:** Support the game and respond to the audience.
+
+Post-Release includes bug patches, balance updates, and any planned DLC or content additions. Each significant update goes through a lightweight version of the same process — scoped, built, tested, released.
+
+**Key output:** Patch notes, updates, DLC (if applicable)
+
+**Who owns it:** Game Director (scope), Lead Programmer (builds), Community Manager (community response)
 
 ---
 
 ## Sprint Structure
 
-*How work is organized into cycles — how long sprints are, how they start and end, and what happens in between.*
+Production (Phase 3) and Beta (Phase 5) are organized into sprints.
 
-**Placeholder:**
-
-- **Sprint length:** *e.g. 2 weeks*
-- **Sprint start:** *e.g. Monday with a brief sync to align on goals*
-- **Sprint end:** *e.g. Friday with a review of what shipped and what didn't*
-- **Mid-sprint check-in:** *e.g. Wednesday async update in [communication channel]*
-
----
-
-## How We Prioritize
-
-*How the team decides what to work on — who makes the call, how urgency vs. importance is weighed, and how scope is managed.*
-
-**Placeholder:** The Game Director owns the task backlog and sets sprint priorities. Team members flag concerns or blockers via...
+| Element | Details |
+|---|---|
+| Sprint length | 2 weeks |
+| Sprint start | Monday — Game Director sets goals and assigns tasks |
+| Mid-sprint check-in | Wednesday — async update in team channel |
+| Sprint end | Friday — review what shipped, what didn't, and why |
+| Backlog | Maintained by Game Director in task management tool |
 
 ---
 
 ## How Decisions Get Made
 
-*A clear breakdown of how different types of decisions are made — creative, technical, production.*
-
-*See [Role Documents](Home) for the full decision authority breakdown per role.*
-
-**Placeholder summary:**
-- **Creative direction (gameplay):** Game Director — final say
-- **Story & characters:** Project Owner — final say
-- **Technical architecture:** Lead Programmer — in alignment with Game Director
-- **Day-to-day task priorities:** Game Director
-- **Public announcements:** Community Manager owns; Game Director approves
-
----
-
-## How Feedback Works
-
-*How work gets reviewed, who gives feedback, and what the expected turnaround is.*
-
-**Placeholder:**
-- Work is submitted as [pull request / shared file / direct message] with a brief description of what changed and why
-- Feedback is given within *[X business days]*
-- The Game Director is the primary reviewer for creative work; the Lead Programmer for technical work
-- Feedback is specific, actionable, and given with reasoning — not just approval or rejection
+| Decision Type | Owner |
+|---|---|
+| Story & character direction | Project Owner — final say |
+| Gameplay & systems design | Game Director — final say |
+| Technical architecture | Lead Programmer — in alignment with Game Director |
+| Scope changes | Game Director — final say |
+| Task priorities & scheduling | Game Director |
+| Public announcements | Community Manager owns; Game Director approves |
+| Hiring / team changes | Game Director |
 
 ---
 
-## Communication Cadence
+## Key Documents by Phase
 
-*How often the team syncs, in what format, and what's expected between syncs.*
-
-*See [Communication Standards](Communication-Standards) for tool-specific guidance.*
-
-**Placeholder:**
-- **Weekly sync:** *e.g. Every Monday, 30 minutes, via [tool]*
-- **Async updates:** *e.g. End-of-day post in [channel] when actively working*
-- **Blockers:** Raised immediately — don't wait for the next sync
+| Phase | Document | Owner |
+|---|---|---|
+| Concept | [Project Proposal](Project-Proposal-Template) | Project Owner |
+| Pre-Production | Game Design Document (GDD) | Project Owner + Game Director |
+| Pre-Production | [Technical Design Document (TDD)](Technical-Design-Document-Template) | Lead Programmer |
+| Pre-Production | Art Style Guide | Game Director + Artists |
+| Pre-Production | Audio Style Guide | Game Director + Sound Designer |
+| All | Milestone & Roadmap | Game Director |
 
 ---
 
 ## Definition of Done
 
-*What does "finished" mean for a task, asset, or feature before it's considered complete?*
-
-**Placeholder:** A task is done when:
+A task is complete when:
 - It meets the spec it was given
 - It has been reviewed and approved by the appropriate role
 - It has been integrated and tested in a stable build
 - It is documented if documentation is relevant
 
----
-
-## Tools We Use
-
-*The tools the team uses for task management, communication, and collaboration.*
-
-| Purpose | Tool |
-|---|---|
-| Task management | *e.g. Notion, Linear, GitHub Projects* |
-| Team communication | *e.g. Discord, Slack* |
-| File sharing | *e.g. Google Drive, Dropbox* |
-| Version control | GitHub — see [Version Control Guidelines](Version-Control-Guidelines) |
-| Documentation | This wiki |
+A phase is complete when all key outputs exist, have been reviewed, and the Game Director has signed off on moving forward.
 
 ---
 

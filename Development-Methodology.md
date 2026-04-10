@@ -137,8 +137,8 @@ Production (Phase 3) and Beta (Phase 5) are organized into sprints.
 |---|---|
 | Sprint length | 2 weeks |
 | Sprint start | Monday — Game Director sets goals and assigns tasks |
-| Mid-sprint check-in | Wednesday — async update in team channel |
-| Sprint end | Friday — review what shipped, what didn't, and why |
+| Mid-sprint check-in | Monday of week 2 — async update in team channel |
+| Sprint end | Monday of week 3 — review what shipped, what didn't, and why; new sprint begins |
 | Backlog | Maintained by Game Director in task management tool |
 
 ---

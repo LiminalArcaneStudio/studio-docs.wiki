@@ -23,9 +23,9 @@ Contact the Game Director to be added to the following:
 | Tool | Purpose |
 |---|---|
 | GitHub — LiminalArcaneStudio org | Version control and repositories |
-| *[Communication tool — e.g. Discord]* | Team chat |
-| *[File sharing — e.g. Google Drive]* | Shared documents and deliverables |
-| *[Task management — e.g. Notion]* | Sprint backlog and task tracking |
+| Discord | Day-to-day team chat and async updates |
+| Milanote | Task management, Kanban, storyboarding, and brainstorming |
+| Google Drive | Shared documents, reference files, and asset deliverables |
 
 ---
 
@@ -74,13 +74,13 @@ Once you're set up, post a brief introduction in the team chat. Let people know 
 ## Common Questions
 
 **Q: I found a bug. What do I do?**
-Report it in *[channel]* with as much detail as possible: what you were doing, what you expected, what happened. Tag the Lead Programmer.
+Report it in Discord with as much detail as possible: what you were doing, what you expected, what happened. Tag the Lead Programmer.
 
 **Q: I need something from another team member. How do I ask?**
-Post in *[channel]* or message them directly. Be specific about what you need, when you need it, and why. If it's a new feature or system request, run it by the Game Director first for prioritization.
+Post in Discord or message them directly. Be specific about what you need, when you need it, and why. If it's a new feature or system request, run it by the Game Director first for prioritization.
 
 **Q: Something is blocking my work. What do I do?**
-Flag it immediately in *[channel]*. Don't wait for the next sync.
+Flag it immediately in Discord. Don't wait for the next sync.
 
 **Q: I disagree with a direction decision. What do I do?**
 Raise it as a conversation with the relevant role — the door is always open. See the [role documents](Home) for who owns what.

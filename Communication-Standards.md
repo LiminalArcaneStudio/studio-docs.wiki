@@ -2,7 +2,9 @@
 
 **Liminal Arcane — Studio Documentation**
 
-> ⚠️ *Fill in the tools and expectations your team actually uses.*
+---
+
+This page defines how the Liminal Arcane team communicates — what tools we use, what belongs where, and what's expected of everyone. Following these standards keeps information from getting lost, reduces duplicated effort, and means no one has to chase down context that should already be findable.
 
 ---
 
@@ -18,19 +20,19 @@
 
 | Tool | Used For |
 |---|---|
-| *[e.g. Discord]* | *e.g. Day-to-day team chat, quick questions, async updates* |
-| *[e.g. GitHub]* | Code reviews, issue tracking, pull requests |
-| *[e.g. Google Drive]* | Shared documents, reference files, deliverables |
-| *[e.g. Email]* | External communication only |
-| This wiki | Permanent documentation and standards |
+| **Discord** | Day-to-day team chat, quick questions, async updates, and blocker flags |
+| **Milanote** | Task management (Kanban), storyboarding, brainstorming, and creative planning — the central hub for project organization |
+| **GitHub** | Version control, code reviews, issue tracking, and pull requests — see [Version Control Guidelines](Version-Control-Guidelines) |
+| **Google Drive** | Shared documents, reference files, and asset deliverables |
+| **This wiki** | Permanent documentation, standards, and role definitions |
 
 ---
 
 ## Response Expectations
 
-- **Urgent blockers:** Flag immediately in *[channel]* — don't wait for the next sync
-- **General messages:** Respond within *[e.g. 24 hours]* on working days
-- **Feedback requests:** Respond within *[e.g. 2–3 business days]* unless marked urgent
+- **Urgent blockers:** Flag immediately in Discord — don't wait for the next sync
+- **General messages:** Respond within 24 hours on working days
+- **Feedback requests:** Respond within 2–3 business days unless marked urgent
 - **After hours:** No expectation of immediate response — async first
 
 ---
@@ -39,7 +41,7 @@
 
 If something is stopping your work:
 
-1. Post in *[channel]* with a brief description of what's blocked and why
+1. Post in the relevant Discord channel with a brief description of what's blocked and why
 2. Tag the relevant person — don't post and hope
 3. Don't wait until a sync — blockers get raised immediately
 
@@ -49,8 +51,9 @@ If something is stopping your work:
 
 | Meeting | Frequency | Format | Owner |
 |---|---|---|---|
-| Team sync | *e.g. Weekly* | *e.g. Video call, 30 min* | Game Director |
-| *[Other]* | *e.g. As needed* | *e.g. Async written update* | *[Role]* |
+| Sprint start | Every 2 weeks — Monday | Team sync | Game Director |
+| Mid-sprint check-in | Every 2 weeks — Monday of week 2 | Async update in Discord | Whole team |
+| Sprint review | Every 2 weeks — Monday of week 3 | Team sync | Game Director |
 
 ---
 
